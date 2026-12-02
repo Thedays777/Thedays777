@@ -1,4 +1,4 @@
-# João Meyer
+# João
 **Desenvolvedor Backend | Node.js & JavaScript**
 
 Focado no desenvolvimento e na estruturação da lógica de servidores e APIs, buscando construir bases de código organizadas, limpas e de fácil manutenção.
